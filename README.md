@@ -24,3 +24,7 @@ python3 main.py
 ```
 
 Writes the letter with a trailing newline to `/output/entry.txt`, creating `/output` if needed.
+
+## Verification
+
+Ran `python3 main.py` locally: `/output/entry.txt` is 608 bytes — the 607-character letter plus one trailing newline, inside the 700-character limit. Output is deterministic; no network, no randomness, stdlib only.
